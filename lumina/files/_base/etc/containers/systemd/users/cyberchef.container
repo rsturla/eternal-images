@@ -3,7 +3,7 @@ Description=A CyberChef container - http://localhost:8080
 After=network-online.target
 
 [Container]
-Image=ghcr.io/gchq/cyberchef:latest
+Image=ghcr.io/gchq/cyberchef:latest@sha256:a9a35401a497fa2319d920e06b9e9bfeecb19b99fc9331ce21a5eefc61256c87
 AutoUpdate=registry
 ContainerName=cyberchef
 PublishPort=8080:80

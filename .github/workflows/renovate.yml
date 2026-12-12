@@ -20,4 +20,4 @@ jobs:
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
 
       - name: Validate Renovate Configuration
-        uses: rsturla/eternal-main/.github/actions/validate-renovate-config@main
+        uses: rsturla/eternal-main/.github/actions/validate-renovate-config@f10ed8985aa39678f478f1ebd2f4b6668c3a5647 # main

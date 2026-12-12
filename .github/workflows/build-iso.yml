@@ -51,7 +51,7 @@ concurrency:
 jobs:
   build-single:
     if: ${{ github.event_name == 'workflow_dispatch' }}
-    uses: rsturla/eternal-main/.github/workflows/_build-iso.yml@main
+    uses: rsturla/eternal-main/.github/workflows/_build-iso.yml@f10ed8985aa39678f478f1ebd2f4b6668c3a5647 # main
     secrets: inherit
     with:
       image-name: ${{ inputs.image-name }}
@@ -67,7 +67,7 @@ jobs:
 
   build-all:
     if: ${{ github.event_name != 'workflow_dispatch' }}
-    uses: rsturla/eternal-main/.github/workflows/_build-iso.yml@main
+    uses: rsturla/eternal-main/.github/workflows/_build-iso.yml@f10ed8985aa39678f478f1ebd2f4b6668c3a5647 # main
     secrets: inherit
     strategy:
       fail-fast: false
