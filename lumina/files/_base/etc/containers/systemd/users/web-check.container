@@ -3,7 +3,7 @@ Description=A Web-Check container (https://github.com/Lissy93/web-check) - http:
 After=network-online.target
 
 [Container]
-Image=ghcr.io/lissy93/web-check:latest
+Image=ghcr.io/lissy93/web-check:latest@sha256:fddab56d8cc89b9fb59a21e710c8f460ef8f302b46c0fb6ef7f6d3023a123622
 AutoUpdate=registry
 ContainerName=web-check
 PublishPort=3000:3000
