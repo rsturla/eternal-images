@@ -3,7 +3,7 @@ Description=A Zot registry container - http://localhost:5000
 After=network-online.target
 
 [Container]
-Image=ghcr.io/project-zot/zot-linux-amd64:latest
+Image=ghcr.io/project-zot/zot-linux-amd64:latest@sha256:9988964dc3f76fed99ad9097d096724d2ebce996643de27fc3915c83491b5a91
 AutoUpdate=registry
 ContainerName=zot
 Exec=serve /etc/zot/config.yaml
