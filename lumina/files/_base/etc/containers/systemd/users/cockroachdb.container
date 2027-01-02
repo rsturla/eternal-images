@@ -3,7 +3,7 @@ Description=A CockroachDB container - http://localhost:8080
 After=network-online.target
 
 [Container]
-Image=docker.io/cockroachdb/cockroach:latest
+Image=docker.io/cockroachdb/cockroach:latest@sha256:e65ed42aecf4ff3090301a06c3bfcc1e7a079bc97878cefb844b7b811f40c764
 AutoUpdate=registry
 ContainerName=cockroachdb
 Exec=start-single-node --http-addr=0.0.0.0:8080 --insecure

@@ -3,7 +3,7 @@ Description=An OWASP ZAP container
 After=network-online.target
 
 [Container]
-Image=ghcr.io/zaproxy/zaproxy:stable
+Image=ghcr.io/zaproxy/zaproxy:stable@sha256:fe2488fefce791fb4cb8588a19b0a3b055f50c66fb6fb729e0f91e3a2c9d88d8
 AutoUpdate=registry
 ContainerName=owasp-zap
 Exec=./zap-webswing.sh
