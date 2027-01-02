@@ -3,7 +3,7 @@ Description=A RustFS server container for local S3 compatible storage - http://l
 After=local-fs.target network-online.target
 
 [Container]
-Image=docker.io/rustfs/rustfs:latest
+Image=docker.io/rustfs/rustfs:latest@sha256:2b7ab5b97481d4670de29826b09999ec809ad94e1825cec39642023477742620
 AutoUpdate=registry
 ContainerName=rustfs
 Exec=/data
